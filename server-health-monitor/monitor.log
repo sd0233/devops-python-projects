@@ -1,0 +1,43 @@
+[2026-03-20 13:10:44] - Starting Server Health Monitor...
+[2026-03-20 13:10:44] - Checking web-01...
+[2026-03-20 18:48:11] - Starting Server Health Monitor...
+[2026-03-20 18:48:11] - OK: web-01 is healthy
+[2026-03-20 18:50:10] - Starting Server Health Monitor...
+[2026-03-20 18:50:10] - OK: web-01 is healthy
+[2026-03-20 18:50:10] - WARNING: web-02 | CPU:78% MEM:70% DISK:60%
+[2026-03-20 18:50:10] - CRITICAL: db-01 | CPU:92% MEM:88% DISK:70%
+[2026-03-20 18:50:10] - ALERT: Server is DOWN!
+[2026-03-20 18:50:10] - Monitor complete!
+[2026-03-20 18:57:04] - Starting Server Health Monitor...
+[2026-03-20 18:57:04] - OK: web-01 is healthy
+[2026-03-20 18:57:04] - WARNING: web-02 | CPU:78% MEM:70% DISK:60%
+[2026-03-20 18:57:04] - CRITICAL: db-01 | CPU:92% MEM:88% DISK:70%
+[2026-03-20 18:57:04] - ALERT: Server is DOWN!
+[2026-03-20 18:57:04] - Monitor complete!
+[2026-03-20 18:59:26] Starting Server Health Monitor...
+[2026-03-20 18:59:26] OK: web-01 is healthy
+[2026-03-20 18:59:26] WARNING: web-02 CPU at 78.0%
+[2026-03-20 18:59:26] CRITICAL: db-01 CPU at 92.0%
+[2026-03-20 18:59:26] ALERT: cache-01 is DOWN!
+[2026-03-20 18:59:26] WARNING: app-01 CPU at 88.0%
+[2026-03-20 18:59:26] Monitor complete!
+[2026-03-20 19:09:21] Starting Server Health Monitor...
+[2026-03-20 19:09:21] OK: web-01 is healthy
+[2026-03-20 19:09:21] WARNING: web-02 CPU at 78.0%
+[2026-03-20 19:09:21] CRITICAL: db-01 CPU at 92.0%
+[2026-03-20 19:09:21] ALERT: cache-01 is DOWN!
+[2026-03-20 19:09:21] WARNING: app-01 CPU at 88.0%
+[2026-03-20 19:09:21] Monitor complete!
+[2026-03-20 19:14:15] Starting Server Health Monitor...
+[2026-03-20 19:14:15] OK: web-01 is healthy
+[2026-03-20 19:14:15] WARNING: web-02 CPU at 78.0%
+[2026-03-20 19:14:15] CRITICAL: db-01 CPU at 92.0%
+[2026-03-20 19:14:15] ALERT: cache-01 is DOWN!
+[2026-03-20 19:14:15] WARNING: app-01 CPU at 88.0%
+[2026-03-20 19:15:22] Starting Server Health Monitor...
+[2026-03-20 19:15:22] OK: web-01 is healthy
+[2026-03-20 19:15:22] WARNING: web-02 CPU at 78.0%
+[2026-03-20 19:15:22] CRITICAL: db-01 CPU at 92.0%
+[2026-03-20 19:15:22] ALERT: cache-01 is DOWN!
+[2026-03-20 19:15:22] WARNING: app-01 CPU at 88.0%
+[2026-03-20 19:15:22] Monitor complete!

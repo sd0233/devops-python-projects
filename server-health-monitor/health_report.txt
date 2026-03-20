@@ -1,0 +1,16 @@
+============================
+SERVER HEALTH REPORT
+2026-03-20 19:15:22
+============================
+web-01 | 192.168.1.10 | CPU:45.0% | OK: web-01 is healthy
+web-02 | 192.168.1.11 | CPU:78.0% | WARNING: web-02 CPU at 78.0%
+db-01 | 192.168.1.12 | CPU:92.0% | CRITICAL: db-01 CPU at 92.0%
+cache-01 | 192.168.1.13 | CPU:55.0% | ALERT: cache-01 is DOWN!
+app-01 | 192.168.1.14 | CPU:88.0% | WARNING: app-01 CPU at 88.0%
+============================
+Total Servers : 5
+OK            : 1
+Warning       : 2
+Critical      : 1
+Alert (Down)  : 1
+============================
