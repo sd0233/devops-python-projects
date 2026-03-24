@@ -1,0 +1,30 @@
+============================
+LOG ANALYSIS REPORT
+2026-03-24 18:24:39
+============================
+
+File     : web-01.log
+Errors   : 0
+Warnings : 7
+
+File     : web-02.log
+Errors   : 4
+Warnings : 4
+
+File     : db-01.log
+Errors   : 2
+Warnings : 2
+
+File     : app-01.log
+Errors   : 2
+Warnings : 4
+
+============================
+Total Files    : 4
+Total Errors   : 8
+Total Warnings : 17
+
+============================
+MOST PROBLEMATIC: web-02.log
+Errors: 4 | Warnings: 4
+============================

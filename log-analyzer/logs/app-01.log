@@ -1,0 +1,10 @@
+2026-03-24 18:24:39 WARNING app-01 High CPU usage
+2026-03-24 18:24:40 ERROR app-01 Disk full
+2026-03-24 18:24:41 WARNING app-01 Memory usage high
+2026-03-24 18:24:42 INFO app-01 Health check passed
+2026-03-24 18:24:43 WARNING app-01 Memory usage high
+2026-03-24 18:24:44 INFO app-01 Request processed
+2026-03-24 18:24:45 INFO app-01 Request processed
+2026-03-24 18:24:46 WARNING app-01 High CPU usage
+2026-03-24 18:24:47 ERROR app-01 Disk full
+2026-03-24 18:24:48 INFO app-01 Request processed
